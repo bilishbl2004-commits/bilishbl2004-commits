@@ -88,7 +88,7 @@
 ### 🔹 Smart Loan Approval Prediction System
 A machine learning project that predicts loan approval status based on customer details using classification algorithms.
 
-🔗 Project Link: [View Project]([YOUR_PROJECT_LINK](https://github.com/bilishbl2004-commits/Smart-loan-approval-prediction-System))
+🔗 Project Link: [View Project](https://github.com/bilishbl2004-commits/Smart-loan-approval-prediction-System)
 
 ---
 
