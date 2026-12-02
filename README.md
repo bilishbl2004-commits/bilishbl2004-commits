@@ -4,7 +4,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Data+Science+%26+AI+Enthusiast;Python+Developer;Machine+Learning+Enthusiast;Aspiring+Data+Scientist" />
 </p><h3 align="center">Data Science & AI Enthusiast | Python Developer</h3><p align="center">
   Passionate about turning data into meaningful insights and building practical machine learning solutions.
-</p><img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">🚀 About Me
+</p><img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+
+🚀 About Me
 
 - 🎓 BCA Graduate – CMS College of Science and Commerce
 - 📚 Currently pursuing Data Science & AI training at Luminar Technolab, Kochi
@@ -92,7 +94,8 @@ Model Performance:
 
 Technologies: Python, Pandas, NumPy, Scikit-learn, Imbalanced-learn, SHAP, Joblib, Streamlit, Plotly.
 
-🔗 Project Repository: "View Project" (YOUR-INDUSTRIAL-PROJECT-REPOSITORY-LINK)
+🔗 Project Repository: "View Project"
+(http://www.bilishbl2004-commits/Smart-Industrial-Predictive-Maintenance_)
 
 ---
 
@@ -109,7 +112,7 @@ Key Highlights:
 
 Technologies: Python, Pandas, Scikit-learn, SMOTE, Streamlit, SQLite.
 
-🔗 Project Repository: "View Project" (https://github.com/bilishbl2004-commits/Smart-loan-approval-prediction-System)
+🔗 Project Repository: "View Project" (http://www.github.com/bilishbl2004-commits/Smart-loan-approval-prediction-System)
 
 ---
 
