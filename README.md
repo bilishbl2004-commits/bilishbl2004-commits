@@ -94,8 +94,7 @@ Model Performance:
 
 Technologies: Python, Pandas, NumPy, Scikit-learn, Imbalanced-learn, SHAP, Joblib, Streamlit, Plotly.
 
-🔗 Project Repository: "View Project"
-(http://www.bilishbl2004-commits/Smart-Industrial-Predictive-Maintenance_)
+🔗 Project Repository: "View Project"(http://www.github.com/bilishbl2004-commits/Smart-Industrial-Predictive-Maintenance_)
 
 ---
 
