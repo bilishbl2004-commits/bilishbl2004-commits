@@ -111,7 +111,7 @@ Key Highlights:
 
 Technologies: Python, Pandas, Scikit-learn, SMOTE, Streamlit, SQLite.
 
-🔗 Project Repository: "View Project" (https://github.com/bilishbl2004-commits/Smart-Industrial-Predictive-Maintenance_)
+🔗 Project Repository: "View Project" (https://github.com/bilishbl2004-commits/Smart-loan-approval-prediction-System)
 
 ---
 
